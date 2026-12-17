@@ -1,4 +1,45 @@
-# GradFrontEnd
+# Expense Tracker: Angular frontend
+
+Responsive Angular web app for recording, editing and visualizing daily expenses and income. It talks to the REST API in [ExpenseTrackerBack](https://github.com/Youssef-Mina/ExpenseTrackerBack).
+
+## Features
+
+- Sign up and sign in against the API
+- Add expenses and income, and view them in separate lists
+- Dashboard with charts of your spending (Chart.js)
+- Routes under `/mytracker` are protected by a route guard
+- Contact page and a not-found page
+
+## Tech stack
+
+Angular 20, TypeScript, HTML/CSS, Chart.js with `ng2-charts` and `chartjs-plugin-datalabels`.
+
+## Run it locally
+
+1. Start the backend first (see the [backend README](https://github.com/Youssef-Mina/ExpenseTrackerBack#readme)). It listens on port 3000.
+2. Then:
+   ```bash
+   git clone https://github.com/Youssef-Mina/ExpenseTrackerFront.git
+   cd ExpenseTrackerFront
+   git checkout master
+   npm install
+   ng serve
+   ```
+3. Open `http://localhost:4200`.
+
+The API address is hard-coded as `http://localhost:3000` in the services under `src/app/services/` (`auth-services.ts`, `expense-service.ts`, `income-service.ts`, `user-service.ts`). Change it there if your backend runs elsewhere.
+
+## Screenshots
+
+Screenshots are not added yet.
+
+## Author
+
+Youssef Mina, [GitHub](https://github.com/Youssef-Mina), [LinkedIn](https://linkedin.com/in/youssef-mina)
+
+---
+
+# Angular CLI reference (original generated README)
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.1.5.
 
